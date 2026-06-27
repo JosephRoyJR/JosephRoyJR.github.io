@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing | Joseph Roy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    .featured-post {
+      background: var(--primary); color: #fff;
+      border-radius: var(--radius-lg); overflow: hidden;
+      display: grid; grid-template-columns: 1fr 1fr;
+      margin-bottom: 3rem; box-shadow: var(--shadow-lg);
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .featured-post:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); text-decoration: none; }
+    .featured-post-img {
+      background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80');
+      background-size: cover; background-position: center;
+      min-height: 320px; position: relative;
+    }
+    .featured-post-img::after { content:''; position:absolute; inset:0; background:rgba(26,61,43,0.35); }
+    .featured-post-body { padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; }
+    .featured-post-body .writing-tag { background: rgba(82,183,136,0.25); color: #a7f3d0; border:none; margin-bottom:1rem; display:inline-block; }
+    .featured-post-body h2 { font-family: var(--font-serif); font-size: 1.7rem; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 0.9rem; }
+    .featured-post-body p { font-size: 0.95rem; color: rgba(255,255,255,0.75); line-height: 1.7; margin-bottom: 1.5rem; }
+    @media (max-width: 640px) {
+      .featured-post { grid-template-columns: 1fr; }
+      .featured-post-img { min-height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">Joseph Roy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="phd.html">PhD</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="grants.html">Grants</a></li>
+        <li><a href="writing.html" class="active">Writing</a></li>
+        <li><a href="interests.html">Interests</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-label">Essays and Reflections</span>
+      <h1>Writing</h1>
+      <p>Where I think out loud — on nature, research, science communication, and ideas I keep returning to.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container" style="max-width:800px;">
+
+      <!-- FEATURED -->
+      <a href="post-birdsong.html" class="featured-post fade-in">
+        <div class="featured-post-img"></div>
+        <div class="featured-post-body">
+          <span class="writing-tag">Featured · Environmental Psychology</span>
+          <h2>Why Birdsong Makes Us Feel Better</h2>
+          <p>
+            A plain-language introduction to my research and the science behind nature sounds.
+            What is actually happening when birdsong lifts your mood — and why that matters for
+            the cities we live in.
+          </p>
+          <span class="btn btn-primary btn-sm" style="align-self:flex-start;">Read Essay</span>
+        </div>
+      </a>
+
+      <!-- POST LIST -->
+      <ul class="writing-list">
+
+        <li class="writing-item fade-in">
+          <div class="writing-date-block">
+            <div class="writing-month">Jun</div>
+            <div class="writing-year">2026</div>
+          </div>
+          <div class="writing-body">
+            <h3><a href="post-urban-noise.html">The Quiet Crisis: Urban Noise and the Mental Health We're Losing</a></h3>
+            <p>
+              Cities are getting louder. Natural soundscapes are disappearing. Here is why that matters
+              more than most people realise, and what the evidence says we should do about it.
+            </p>
+            <span class="writing-tag tag-opinion">Opinion</span>
+          </div>
+        </li>
+
+        <li class="writing-item fade-in">
+          <div class="writing-date-block">
+            <div class="writing-month">Jun</div>
+            <div class="writing-year">2026</div>
+          </div>
+          <div class="writing-body">
+            <h3><a href="post-esrc.html">What Does It Actually Mean to Be an ESRC-Funded Researcher?</a></h3>
+            <p>
+              A reflection on the funding landscape, the WGSSS network, and what interdisciplinary
+              social science research looks like from the inside.
+            </p>
+            <span class="writing-tag">Research Life</span>
+          </div>
+        </li>
+
+        <li class="writing-item fade-in">
+          <div class="writing-date-block">
+            <div class="writing-month">Jun</div>
+            <div class="writing-year">2026</div>
+          </div>
+          <div class="writing-body">
+            <h3><a href="post-kerala.html">From Kerala to Bangor: An Academic Journey Across Three Countries</a></h3>
+            <p>
+              On studying zoology in India, ecology in Glasgow, and ending up studying birdsong in Wales.
+              What the journey taught me about curiosity, persistence and following the question.
+            </p>
+            <span class="writing-tag tag-personal">Personal</span>
+          </div>
+        </li>
+
+        <li class="writing-item fade-in">
+          <div class="writing-date-block">
+            <div class="writing-month">Jun</div>
+            <div class="writing-year">2026</div>
+          </div>
+          <div class="writing-body">
+            <h3><a href="post-anthropogenic.html">Anthropogenic Evolution: How Humans Are Reshaping Nature at Warp Speed</a></h3>
+            <p>
+              Birds are singing at higher pitches. Animals are shifting their daily schedules.
+              The pace of human-driven evolutionary change is staggering, and it has direct
+              implications for the soundscapes we study.
+            </p>
+            <span class="writing-tag">Science</span>
+          </div>
+        </li>
+
+      </ul>
+
+      <div style="margin-top:2.5rem;padding:2rem;background:var(--bg-alt);border-radius:var(--radius-lg);border:1px solid var(--border);text-align:center;">
+        <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:1rem;">
+          More writing on the way. Follow along on
+          <a href="https://www.linkedin.com/in/joseph-roy-jr/" target="_blank" style="font-weight:600;">LinkedIn</a>
+          or <a href="contact.html">get in touch</a> if you would like to collaborate on a piece.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">Joseph Roy</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="phd.html">PhD Research</a>
+          <a href="publications.html">Publications</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://www.linkedin.com/in/joseph-roy-jr/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Joseph Roy · PhD Researcher, Bangor University · School of Environmental and Natural Sciences</p>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

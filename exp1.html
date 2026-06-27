@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 1: VR Birdsong Biodiversity | Joseph Roy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">Joseph Roy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="phd.html" class="active">PhD</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="grants.html">Grants</a></li>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="interests.html">Interests</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-label">PhD Study 1 of 3 · Data Collection Complete</span>
+      <h1>Does Nature Sound Richness Shape Human Wellbeing?</h1>
+      <p>A laboratory study using virtual reality and controlled soundscapes to investigate the
+      psychological effects of varying levels of natural soundscape biodiversity.
+      Bird species were used as the primary proxy for nature sounds.</p>
+      <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+        <span class="status-pill complete">Data collected</span>
+        <span style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Reflexive Thematic Analysis in progress</span>
+        <a href="phd.html" style="color:var(--accent);font-size:0.85rem;font-weight:600;margin-left:auto;">Back to PhD overview</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container" style="max-width:860px;">
+
+      <nav class="page-toc" aria-label="On this page">
+        <h4>On this page</h4>
+        <ol>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#background">Background and Theory</a></li>
+          <li><a href="#design">Study Design</a></li>
+          <li><a href="#measures">What We Measured</a></li>
+          <li><a href="#status">Status</a></li>
+          <li><a href="#ethics">Ethics and Data</a></li>
+        </ol>
+      </nav>
+
+      <div id="overview" class="prose fade-in">
+        <h2>Overview</h2>
+        <p>
+          This study asks a deceptively simple question: does it matter, for your wellbeing, how rich and
+          varied the natural sounds around you are? We know that natural soundscapes generally improve mood
+          and reduce stress. But very little research has isolated the role of <strong>acoustic biodiversity</strong>
+          specifically. Does richness and variety in a natural soundscape amplify its restorative effects, or
+          does any amount of nature sound produce the same result?
+        </p>
+        <p>
+          Bird species were chosen as the primary proxy for nature sounds in this study. Birdsong is
+          measurable, ecologically meaningful, and the most extensively studied component of natural
+          soundscapes in the psychoacoustic literature. The number of bird species present directly
+          reflects the broader health and richness of an acoustic environment.
+        </p>
+        <p>
+          To test this, we designed a laboratory experiment that manipulates both the <em>visual environment</em>
+          participants perceive and the <em>species richness</em> of the soundscape they hear, allowing us to
+          disentangle auditory from visual effects and identify exactly what drives psychological restoration.
+        </p>
+        <p style="margin-top:1rem;padding:0.9rem 1.1rem;background:var(--accent-light);border-radius:var(--radius);font-size:0.88rem;color:var(--primary);">
+          <strong>Collaboration:</strong> This study was conducted in collaboration with <a href="https://research.bangor.ac.uk/en/persons/whitney-fleming" target="_blank">Whitney Fleming</a> (Research Fellow, Bangor University).
+        </p>
+      </div>
+
+      <figure style="margin:2rem 0;">
+        <img src="Exp 1.jpg" alt="Study 1 VR laboratory setup" style="width:100%;border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);" />
+        <figcaption style="font-size:0.8rem;color:var(--text-muted);margin-top:0.6rem;text-align:center;">Study 1 laboratory setup — VR-based birdsong biodiversity experiment</figcaption>
+      </figure>
+
+      <div id="background" class="prose fade-in" style="margin-top:3rem;">
+        <h2>Background and Theory</h2>
+        <p>
+          Two influential theories inform this study. <strong>Attention Restoration Theory (ART)</strong>
+          proposes that natural environments restore directed attention by providing "soft fascination":
+          effortless engagement that allows depleted attentional resources to recover. Natural soundscapes,
+          with their pattern and variety, may do exactly this.
+        </p>
+        <p>
+          <strong>Stress Recovery Theory (SRT)</strong> takes a more physiological perspective, suggesting
+          that exposure to natural stimuli triggers a rapid stress recovery response, reducing cortisol and
+          activating parasympathetic nervous system activity.
+        </p>
+        <p>
+          Both theories predict that natural sounds should be restorative. But neither specifies what
+          level of ecological richness is optimal, or whether perceived diversity (how many species
+          a listener can distinguish) correlates with actual diversity. This study begins to address those gaps.
+        </p>
+      </div>
+
+      <div id="design" class="prose fade-in" style="margin-top:3rem;">
+        <h2>Study Design</h2>
+        <p>
+          The study uses a <strong>within-subjects factorial design</strong>, combining three visual
+          conditions with three soundscape richness levels, producing nine experimental conditions.
+          Each participant experienced all conditions across sessions.
+        </p>
+
+        <h3>Visual Conditions</h3>
+        <ul>
+          <li><strong>No visual:</strong> Blank, turned-off VR headset — sound only, no visual stimulus</li>
+          <li><strong>Urban visual:</strong> A 360-degree urban environment delivered via VR headset</li>
+          <li><strong>Rural visual:</strong> A 360-degree natural/rural environment delivered via VR headset</li>
+        </ul>
+
+        <h3>Soundscape Conditions</h3>
+        <ul>
+          <li><strong>Low richness:</strong> 2 bird species</li>
+          <li><strong>Medium richness:</strong> 7 bird species</li>
+          <li><strong>High richness:</strong> 15 bird species</li>
+        </ul>
+
+        <p>
+          Soundscapes were created from recordings of North Wales bird species, carefully normalised
+          and mixed to ensure the only variable between conditions was species number rather than
+          overall loudness or temporal density.
+        </p>
+        <p>
+          Following each condition, participants took part in a brief semi-structured interview to
+          explore their subjective experience in their own words.
+        </p>
+
+        <table class="exp-methods-table">
+          <thead>
+            <tr><th>Parameter</th><th>Detail</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Design</td><td>Within-subjects factorial (3 visual × 3 soundscape)</td></tr>
+            <tr><td>Sample</td><td>N = 180 participants</td></tr>
+            <tr><td>Setting</td><td>University laboratory</td></tr>
+            <tr><td>VR equipment</td><td>360-degree video via VR headset</td></tr>
+            <tr><td>Soundscape species</td><td>2 / 7 / 15 North Wales bird species</td></tr>
+            <tr><td>Qualitative method</td><td>Semi-structured interview (3 questions per condition)</td></tr>
+            <tr><td>Analysis approach</td><td>Reflexive Thematic Analysis (Braun and Clarke, 2019)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="measures" class="prose fade-in" style="margin-top:3rem;">
+        <h2>What We Measured</h2>
+        <p>
+          Rather than relying solely on standardised questionnaires, this study centred the
+          <em>participant's own experience</em> through qualitative interview. Three questions
+          guided each post-condition conversation:
+        </p>
+        <ul>
+          <li>How, if at all, did what you just heard (and saw) contribute to your sense of wellbeing?</li>
+          <li>Did the experience bring to mind any memories or associations?</li>
+          <li>Was there anything about the experience you found unpleasant or distracting?</li>
+        </ul>
+        <p>
+          Interview responses are being analysed using <strong>Reflexive Thematic Analysis</strong>,
+          a qualitative methodology that generates themes from the data rather than imposing a
+          predetermined coding framework. This allows themes to emerge from participants'
+          actual language and meaning-making rather than our assumptions.
+        </p>
+        <p>
+          A cognitive measure was also administered after each soundscape exposure to capture
+          attentional effects.
+        </p>
+      </div>
+
+      <div id="status" class="prose fade-in" style="margin-top:3rem;">
+        <h2>Status</h2>
+        <p>
+          Data collection for Study 1 is <strong>complete</strong>. All 180 participants have been seen,
+          and interview recordings have been transcribed. The analysis pipeline is now under development,
+          working through the thematic analysis stages: familiarisation, initial coding, theme generation
+          and reporting. My analytical focus for this study is the <strong>Reflexive Thematic Analysis</strong> of the qualitative interview data.
+        </p>
+        <p>
+          Findings will be submitted for publication in a peer-reviewed journal on completion of the
+          analysis. This page will be updated with a summary of findings once available.
+        </p>
+      </div>
+
+      <div id="ethics" class="fade-in" style="margin-top:3rem;">
+        <div class="gdpr-note">
+          <strong>Ethics and Data Protection</strong><br>
+          This study was approved by the Bangor University College of Science and Engineering Ethics
+          Committee. All data were collected and are stored in accordance with UK GDPR and the
+          British Psychological Society Code of Ethics and Conduct. Participants provided informed
+          consent and were debriefed on completion. No personally identifiable participant data
+          are published on this page.
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="phd.html" class="btn btn-green-outline">Back to PhD Overview</a>
+        <a href="exp2.html" class="btn btn-primary">Next: Study 2</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">Joseph Roy</div>
+        <div class="footer-links">
+          <a href="phd.html">PhD Overview</a>
+          <a href="exp2.html">Study 2</a>
+          <a href="exp3.html">Study 3</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Joseph Roy · PhD Researcher, Bangor University · School of Environmental and Natural Sciences</p>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>
